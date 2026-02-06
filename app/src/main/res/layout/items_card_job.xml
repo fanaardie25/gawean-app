@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    android:id="@+id/card_job"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/vh_name"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Front End Dev"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+        <TextView
+            android:id="@+id/vh_company"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="PT XYZ"
+            android:textSize="16sp"
+            android:layout_marginBottom="15dp"/>
+        <TextView
+            android:id="@+id/vh_location"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Onsite (bandung)" />
+        <TextView
+            android:id="@+id/vh_experience"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Min 4 years dhfjsd"
+            android:layout_marginBottom="10dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/btn_apply"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Apply"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <ImageView
+                android:id="@+id/btn_save"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:srcCompat="@drawable/baseline_bookmark_border_24" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
